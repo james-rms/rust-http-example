@@ -2,7 +2,7 @@
 build-upstream:
 	cargo build -p upstream-server
 
-run-upstream:
+run-upstream: data/flight_schedule.csv
 	cargo run -p upstream-server
 
 data/flight_schedule.csv:
